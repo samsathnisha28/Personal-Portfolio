@@ -1,0 +1,181 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ff;
+    color: #3b212def;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: #3c1b2a;
+    padding: 18px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #c4a7ff;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #c4a7ff;
+}
+
+/* Home Section */
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #e8ddff, #ffffff);
+}
+
+.home h3 {
+    color: #bd5290;
+    font-size: 24px;
+}
+
+.home h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.home h2 {
+    color: #bd5260;
+    margin-bottom: 15px;
+}
+
+.home p {
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd52a2;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #8c325f;
+}
+
+/* Common Sections */
+section:not(.home) {
+    padding: 65px 10%;
+}
+
+section h2 {
+    text-align: center;
+    color: #bd5299;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* About */
+#about p {
+    max-width: 750px;
+    text-align: center;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 750px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #bd52a6;
+    margin-bottom: 10px;
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-list span {
+    background: #bd528d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+/* Contact */
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+#contact a {
+    color: #bd5269;
+}
+
+/* Footer */
+footer {
+    background: #3c1b2d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    section:not(.home) {
+        padding: 45px 6%;
+    }
+}
